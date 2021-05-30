@@ -1,12 +1,10 @@
-hey welcome to tamon! our prefix is "t!" (case sensitive)
-***
-to start off, you can do **t!work** to start earning coins. this command can be done every hour and you automatically start off with a job.
-if you feel like that takes too long, dont worry you can do **t!beg**. yes, it gives you less coins but the cooldown is far lower being only a minute.
-next, once youve got enough money, you can do **t!shop** to so you can use **t!buy [item name]** to buy a fishing rod or a pickaxe to unlock** t!fish** and **t!mine**.
+# Tamon Wiki
+This wiki is specifically for people using the hosted bot by braden#6668. Self hosting documentation will be coming soon.
 
-after fishing and mining, you can to **t!fish bag** or **t!mine bag** to see the items youve collected, then by doing **t!sell [item name]** you can sell and gain money that way as well.
+## Starting out
+To get started simply run the command `t!work`. This will then prompt you to complete a small challenge and in turn you can get rewards such as coins and/or pets. If you would like to see how much you have earned you can check your balance with `t!balance`.
+> **Tip!** You can check your work stats with `t!work stats`.
+If you would like to make more money in the future you can check out `t!shop` to purchase items that allow access to different commands such as `t!mine` and `t!fish`.
 
-if youre into gambling, theres also **t!flip [amount]** or **t!roll [amount]** to gamble your money. test it out!
-
-lastly, we have **t!slap** and **t!kiss**. try them out, see what they do!
-
+## Server owners
+Currently the bot prefix will have to be `t!` but we are developing a command to change that very soon. Stay tuned!
